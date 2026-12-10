@@ -162,7 +162,8 @@ jobs:
               CONFIG_PACKAGE_zte-iptv-msd \
               CONFIG_PACKAGE_luci \
               CONFIG_PACKAGE_luci-theme-argon \
-              CONFIG_PACKAGE_luci-i18n-base-zh-cn \n              CONFIG_CCACHE
+              CONFIG_PACKAGE_luci-i18n-base-zh-cn \
+              CONFIG_CCACHE
             do
               if grep -qx "${sym}=y" .config; then
                 echo "OK   ${sym}"
